@@ -33,7 +33,7 @@
 [![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)](#)
 [![三持](https://img.shields.io/badge/🔥%20三持-E96443?style=flat)](#)
 
-🛰️ 今日 Claude Code：<!-- cc:start -->**v2.1.347**<!-- cc:end --> · 离线安装包见 [cc-releases](https://github.com/nancheung/cc-releases)
+🛰️ 今日 Claude Code：<!-- cc:start -->**v2.1.348**<!-- cc:end --> · 离线安装包见 [cc-releases](https://github.com/nancheung/cc-releases)
 
 ### ☕ 后端
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=coffeescript&logoColor=white)](#)
